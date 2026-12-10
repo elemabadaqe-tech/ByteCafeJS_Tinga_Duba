@@ -446,7 +446,10 @@ main > section {             /* child combinator */
   margin: 0 0 1.5rem;
   padding: 0.2rem 0.9rem;
   border-radius: 99px;
+  border: 0;
+  font: inherit;
   font-weight: 600;
+  cursor: pointer;
 }
 
 .open-status:empty { display: none; }

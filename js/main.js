@@ -26,6 +26,10 @@ if (isOpen(now.getDay(), now.getHours())) {
   openStatus.className = 'open-status is-closed';
 }
 
+openStatus.addEventListener('click', () => {
+  document.querySelector('#menu').scrollIntoView({ behavior: 'smooth' });
+});
+
 let menu = [];
 let category = 'all';
 let searchText = '';
